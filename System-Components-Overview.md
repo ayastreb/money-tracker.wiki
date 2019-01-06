@@ -6,7 +6,7 @@ MoneyTracker is a [Progressive Web App](https://developers.google.com/web/progre
 
 The web app is static and hosted at [Surge.sh](https://surge.sh/), meaning there is no server to process requests. The app is built locally on developer's machine and deployed to Surge as a package of static files (HTML/CSS/JS).
 
-[Webtask.io](https://webtask.io/) is used for API resources like currency exchange service. Webtask is a JavaScript function which can process HTTP requests and runs in a cloud container provided by Auth0.
+[Webtask.io](https://webtask.io/) is used for API resources like currency exchange service. Webtask is a JavaScript function which can process HTTP requests and runs in a cloud container provided by [Auth0.com](https://auth0.com/).
 
 User data is stored locally on device in [PouchDB](https://pouchdb.com/) and synchronized to a cloud [CouchDB](http://couchdb.apache.org/) server.
 
