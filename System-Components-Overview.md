@@ -1,5 +1,3 @@
-# Overview
-
 ![System Components Overview](https://raw.githubusercontent.com/ayastreb/money-tracker/master/docs/assets/system-components-overview.svg)
 
 MoneyTracker is a [Progressive Web App](https://developers.google.com/web/progressive-web-apps/) built with [React](https://reactjs.org/) and [Semantic UI](https://react.semantic-ui.com/).
