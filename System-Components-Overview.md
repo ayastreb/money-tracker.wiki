@@ -4,7 +4,7 @@
 
 MoneyTracker is a [Progressive Web App](https://developers.google.com/web/progressive-web-apps/) built with [React](https://reactjs.org/) and [Semantic UI](https://react.semantic-ui.com/).
 
-The web app is a static and hosted at [Surge.sh](https://surge.sh/), meaning there is no server to process requests. The app is built locally on developer's machine and deployed to Surge as a package of static files (HTML/CSS/JS).
+The web app is static and hosted at [Surge.sh](https://surge.sh/), meaning there is no server to process requests. The app is built locally on developer's machine and deployed to Surge as a package of static files (HTML/CSS/JS).
 
 [Webtask.io](https://webtask.io/) is used for API resources like currency exchange service. Webtask is a JavaScript function which can process HTTP requests and runs in a cloud container provided by Auth0.
 
